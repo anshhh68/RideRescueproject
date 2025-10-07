@@ -82,8 +82,8 @@ The app will be available at `http://localhost:3000`.
 
 ## 👨‍💻 Author
 
-**Hem Varia**
-[GitHub Profile](https://github.com/hemvaria)
+**Ansh Paswan**
+
 [Portfolio / Contact](#)
 
 ---
